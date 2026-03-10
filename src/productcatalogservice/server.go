@@ -84,7 +84,6 @@ func main() {
 
 	flag.Parse()
 
-	// set injected latency
 	if s := os.Getenv("EXTRA_LATENCY"); s != "" {
 		v, err := time.ParseDuration(s)
 		if err != nil {
@@ -97,18 +96,12 @@ func main() {
 	}
 
 	sigs := make(chan os.Signal, 1)
-	signal.Notify(sigs, syscall.SIGUSR1, syscall.SIGUSR2)
+	signal.Notify(sigs, os.Interrupt, syscall.SIGTERM)
 	go func() {
 		for {
 			sig := <-sigs
 			log.Printf("Received signal: %s", sig)
-			if sig == syscall.SIGUSR1 {
-				reloadCatalog = true
-				log.Infof("Enable catalog reloading")
-			} else {
-				reloadCatalog = false
-				log.Infof("Disable catalog reloading")
-			}
+			log.Infof("Signal received; catalog reload toggling is disabled in this build")
 		}
 	}()
 
@@ -126,7 +119,6 @@ func run(port string) string {
 		log.Fatal(err)
 	}
 
-	// Propagate trace context
 	otel.SetTextMapPropagator(
 		propagation.NewCompositeTextMapPropagator(
 			propagation.TraceContext{}, propagation.Baggage{}))

@@ -1,0 +1,12 @@
+Service,Betweenness,In_Degree,Out_Degree,PageRank,Closeness
+frontend,0.000000,0,7,0.062763,0.000000
+cartservice,0.022222,2,1,0.080355,0.200000
+productcatalogservice,0.000000,3,0,0.140182,0.300000
+currencyservice,0.000000,3,0,0.148658,0.300000
+paymentservice,0.000000,1,0,0.072734,0.133333
+shippingservice,0.000000,2,1,0.080355,0.200000
+emailservice,0.000000,1,0,0.072734,0.133333
+checkoutservice,0.022222,1,6,0.070384,0.100000
+recommendationservice,0.000000,1,1,0.070384,0.100000
+adservice,0.000000,1,0,0.070384,0.100000
+redis-cart,0.000000,1,0,0.131065,0.180000
