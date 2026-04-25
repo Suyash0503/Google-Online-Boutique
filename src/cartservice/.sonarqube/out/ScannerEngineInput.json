@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1773683969000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "cartservice"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "2348C29F-E8D3-4955-916D-D609CBC97FCB,59825342-CE64-4AFA-8744-781692C0811B"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.projectKey",
+      "value": "cartservice:2348C29F-E8D3-4955-916D-D609CBC97FCB"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.projectName",
+      "value": "cartservice"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.projectBaseDir",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.working.directory",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.sources",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\cartstore\\AlloyDBCartStore.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\cartstore\\ICartStore.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\cartstore\\RedisCartStore.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\cartstore\\SpannerCartStore.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\Program.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\services\\CartService.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\services\\HealthCheckService.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\Startup.cs,\"C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\.NETCoreApp,Version=v10.0.AssemblyAttributes.cs\",C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\protos\\Cart.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\protos\\CartGrpc.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\cartservice.AssemblyInfo.cs,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\appsettings.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\.dockerignore,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\Dockerfile,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\Dockerfile.debug,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\protos\\Cart.proto,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\cartservice.csproj.nuget.dgspec.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\project.assets.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\bin\\Debug\\net10.0\\cartservice.deps.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\bin\\Debug\\net10.0\\cartservice.runtimeconfig.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\bin\\Debug\\net10.0\\cartservice.staticwebassets.endpoints.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\cartservice.sourcelink.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\rjsmcshtml.dswa.cache.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\rjsmrazor.dswa.cache.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\rpswa.dswa.cache.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\staticwebassets.build.endpoints.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\src\\obj\\Debug\\net10.0\\staticwebassets.build.json"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "2348C29F-E8D3-4955-916D-D609CBC97FCB.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.projectKey",
+      "value": "cartservice:59825342-CE64-4AFA-8744-781692C0811B"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.projectName",
+      "value": "cartservice.tests"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.projectBaseDir",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.working.directory",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.tests",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\obj\\cartservice.tests.csproj.nuget.dgspec.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\obj\\project.assets.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\appsettings.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\cartservice.deps.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\cartservice.runtimeconfig.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\cartservice.staticwebassets.endpoints.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\cartservice.tests.deps.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\bin\\Debug\\net10.0\\cartservice.tests.runtimeconfig.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\obj\\Debug\\net10.0\\cartservice.tests.sourcelink.json,C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\tests\\CartServiceTests.cs"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "59825342-CE64-4AFA-8744-781692C0811B.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\suyas\\microservices-demo\\src\\cartservice\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.login",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
